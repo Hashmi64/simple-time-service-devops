@@ -14,14 +14,21 @@ GET /
 }
 
 Prerequisites
-
-Docker (https://docs.docker.com/get-docker/
-)
+- Docker  
+  https://docs.docker.com/get-docker/
+- Internet access to pull public Docker images
 
 Internet access to pull public images
 Run Locally Using Docker
 Pull Image
 docker pull hashmi437/simple-time-service:latest
+
+## Run Locally Using Docker
+
+### Pull Image
+```bash
+docker pull hashmi437/simple-time-service:latest
+
 
 Run Container
 docker run -p 8080:8080 hashmi437/simple-time-service:latest
@@ -51,6 +58,6 @@ terraform init
 terraform apply
 
 Access Application
-
 After apply completes, Terraform outputs the ALB DNS name.
+# simpletime-alb-422661893.ap-south-1.elb.amazonaws.com
 Open it in a browser to access the service.
